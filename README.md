@@ -1,35 +1,23 @@
-# Hi, I'm Chirag 👋
+### Chirag Lodhi
 
-Most of my work lives where businesses already talk to their customers, WhatsApp, and I build the automation behind it.
-Based in Indore, headed for Bengaluru.
+I audit GTM and pricing funnels for early-stage AI startups and build the WhatsApp and webhook workflows that close the gaps. Based in Indore, ready to relocate to Bengaluru.
 
-## What I work with
-- **Automation:** n8n (self-hosted), WhatsApp Business API (WATI)
-- **AI:** Claude API, prompt engineering
-- **Data:** Supabase + pgvector
+My GTM and pricing teardowns live at **[chiraglodhi.github.io](https://chiraglodhi.github.io)** (anonymized; full PDFs on request). This GitHub holds the working automations behind that work.
 
-## Currently expanding towards
-Python, RAG, MCP and LangGraph.
+#### Live prototypes
 
-## Work
-Projects go here as they ship, each with a demo video, the workflow, and an
-honest write-up of what it does and doesn't do.
+**[bolna-whatsapp-reply-loop](https://github.com/chiraglodhi/bolna-whatsapp-reply-loop)**
+Catches post-call WhatsApp replies in voice AI workflows, classifies intent with OpenAI strict JSON schemas, enforces fail-closed opt-outs, and routes alerts to Slack using fixed reply templates instead of free-text LLM output.
 
-## Find me
-- LinkedIn: [linkedin.com/in/chiraglodhi](https://linkedin.com/in/chiraglodhi)
-- Email: chiraglodhi13@gmail.com
+**[whatsapp-lead-followup-n8n](https://github.com/chiraglodhi/whatsapp-lead-followup-n8n)**
+Bilingual (Hindi/English) WhatsApp lead qualification and automated follow-up with Twilio webhook signature verification, duplicate filtering, and structured validation.
 
-<!--
-**chiraglodhi/chiraglodhi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Both run on n8n Cloud, Supabase (Postgres), OpenAI, Slack, and the Twilio WhatsApp Sandbox.
 
-Here are some ideas to get you started:
+#### Stack I ship with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+n8n, Supabase, OpenAI, Claude, Twilio, Slack.
+
+#### Links
+
+[Portfolio](https://chiraglodhi.github.io) · [LinkedIn](https://www.linkedin.com/in/chiraglodhi) · [chiraglodhi13@gmail.com](mailto:chiraglodhi13@gmail.com)
